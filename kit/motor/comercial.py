@@ -21,7 +21,7 @@ import agnes, kling, voz, graficos, trilha  # noqa: E402
 RAIZ = AQUI.parent.parent  # raiz do projeto (obra/ e saida/ ficam aqui, fora do git)
 X = 0.7                     # duração do dissolve entre segmentos (s)
 ENTRA = 0.2                 # a voz da cena entra ainda na fusão: o som puxa a imagem seguinte
-LOGO = os.environ.get('LOGO', str(Path.home() / 'projetos/inema-design/marca/logo-inema-club-horizontal-1200.png'))
+LOGO = os.environ.get('LOGO', str(Path.home() / 'projetos/arckhe-design/marca/logo-arckhe-club-horizontal-1200.png'))
 ESTILO = ('Cinematic film still from an emotional Brazilian TV commercial, shot on 35mm anamorphic lens, '
           'shallow depth of field, photorealistic natural skin texture, natural cinematic light, vivid but natural '
           'color, no text, no letters, no logos, exactly one of each person, natural anatomy.')

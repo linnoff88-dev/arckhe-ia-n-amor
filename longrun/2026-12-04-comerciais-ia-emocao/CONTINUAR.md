@@ -1,6 +1,6 @@
 # CONTINUAR — ia-n-amor: conferir os 24 vídeos e publicar
 
-Projeto: `~/projetos/ia-n-amor` (repo público inematds/ia-n-amor, autor dos commits `inematds <inematds@gmail.com>`).
+Projeto: `~/projetos/ia-n-amor` (repo público linnoff88-dev/ia-n-amor, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`).
 Antes de agir, leia nesta pasta: goal.md → state.md → plan.md → canal.md → últimas linhas de progress.md e decisions.md.
 
 ## Onde está
@@ -13,7 +13,7 @@ Antes de agir, leia nesta pasta: goal.md → state.md → plan.md → canal.md �
 ## Ordens do Nei (citadas, 04/12/2026)
 - "a voz da michele" (ElevenLabs FIEA0c5UHH9JnvWaQrXS), "a música deve variar", "ainda a música ficou um pouco alta" (musica_vol 1.3), "podemos por voz no cta".
 - "todos vídeos temos de fazer além de 16x9 9x16 e as imagens ser apropriadas".
-- "pode fazer todas e publicar nos canais" — canais: YouTube lives1, lives3, lives4, lives7, lives11, lives12; Telegram INEMA.TDS e INEMA.NCIA; "pode ser as duas versões em cada um".
+- "pode fazer todas e publicar nos canais" — canais: YouTube lives1, lives3, lives4, lives7, lives11, lives12; Telegram ARCKHÉ AI.TDS e ARCKHÉ AI.NCIA; "pode ser as duas versões em cada um".
 - "publique tudo no portal também".
 
 ## O que falta (nesta ordem)
@@ -21,11 +21,11 @@ Antes de agir, leia nesta pasta: goal.md → state.md → plan.md → canal.md �
 2. `python3 kit/motor/prompts.py ../comerciais/*.json --pasta ../prompts/comerciais` (dentro de `kit/motor`) para atualizar as fichas de prompt; commit + push.
 3. Mandar no v3 os 12 em 16:9 e os 12 em 9:16 como VÍDEO (sendVideo, `supports_streaming`), não documento.
 4. YouTube pelo yt-pubx (`~/projetos/yt-pubx/yt-pubx publicar <mp4> --canal livesN --contexto "..." --dry-run`, olhar a thumb, depois `--plano`). 16:9 como vídeo normal, 9:16 como Short. Seis canais × 24 arquivos = 144 envios: a cota do YouTube não deixa num dia só; quando der `quotaExceeded`, pare e continue no dia seguinte (ou use `--agendar`). Anote cada link em progress.md.
-5. Telegram INEMA.TDS e INEMA.NCIA pela skill `postar-telegram` (um tópico por série ou um tópico com os 12; capa pelo Codex).
+5. Telegram ARCKHÉ AI.TDS e ARCKHÉ AI.NCIA pela skill `postar-telegram` (um tópico por série ou um tópico com os 12; capa pelo Codex).
 6. Guia (`guia/index.html`, `guia/en/`, `guia/es/`): trocar os cartões "Em breve no YouTube" pelos links reais e acrescentar as séries C (amor jovem) e D (adrenalina). Guia sem comandos.
-7. Portal (inema.club) pela skill `atualiza-portal`.
+7. Portal (arckhe) pela skill `atualiza-portal`.
 8. Revisor independente (Agent general-purpose novo, modelo `~/.claude/runbooks/revisor-independente.md`), nota em `~/projetos/wifi/scripts/revisor-nota.py`.
-9. Commit + push (inematds). Atualizar state.md/progress.md. Gravar `CONTINUAR.resultado`.
+9. Commit + push (linnoff88-dev). Atualizar state.md/progress.md. Gravar `CONTINUAR.resultado`.
 
 ## Travas
 - Nunca apagar mensagem no Telegram sem aprovação individual do Nei para cada item.

@@ -8,7 +8,7 @@
 
 ## Falta
 - Revisor independente do guia (em andamento); depois registrar nota. Publicação dos vídeos aguarda o OK do Nei.
-- Publicar (YouTube lives1,3,4,7,11,12 + Telegram INEMA.TDS/INEMA.NCIA) SÓ depois do OK do Nei ao piloto (pergunta pendente).
+- Publicar (YouTube lives1,3,4,7,11,12 + Telegram ARCKHÉ AI.TDS/ARCKHÉ AI.NCIA) SÓ depois do OK do Nei ao piloto (pergunta pendente).
 
 ## Como retomar (comandos exatos)
 ```
@@ -22,5 +22,5 @@ python3 kit/motor/comercial.py kit/comerciais/a1-receita.json --ate montar
 ## 04/12 13h — publicado
 - 24 vídeos conferidos (folha, yuv420p, −14 LUFS) e no v3 (msgs 2314–2339). Fichas de prompt 9e054c4.
 - YouTube: lives1, lives3, lives4, lives7 completos; lives12 8/24 (limite diário); lives11 0/24 (OAuth vencido). Retomar: `obra/yt-publica3.sh` (pula o que já está em obra/logs/yt-links.txt).
-- Telegram INEMA.TDS t.me/c/2174331656/5762 · INEMA.NCIA t.me/c/2414677686/1220.
+- Telegram ARCKHÉ AI.TDS t.me/c/2174331656/5762 · ARCKHÉ AI.NCIA t.me/c/2414677686/1220.
 - Guia com os 12 + links (4a9d656/5967010); portal aecfcf0. Revisor 7,5: miniaturas C1/C2/D1/D2 com personagem diferente do vídeo (sugestão pendente ao Nei).

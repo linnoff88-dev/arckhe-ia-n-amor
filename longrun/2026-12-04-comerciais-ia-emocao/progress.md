@@ -14,7 +14,7 @@
   Defeito leve aceito: B2 c2 — selo vermelho pequeno na interface da câmera do celular (Agnes).
 - Kling total: 760 créditos (2324,8 → 1564,8).
 - Publicação: ESPERANDO aprovação do Nei no piloto (regra protótipo antes do lote).
-- 2026-12-04 01:15 · repo público https://github.com/inematds/ia-n-amor (main) + Pages por workflow; /guia/, /guia/en/, /guia/es/ → 200. PLAYBOOK.md (passo 3 rodado do zero numa cópia limpa). README PT/EN/ES. Revisor independente em andamento.
+- 2026-12-04 01:15 · repo público https://github.com/linnoff88-dev/arckhe-ia-n-amor (main) + Pages por workflow; /guia/, /guia/en/, /guia/es/ → 200. PLAYBOOK.md (passo 3 rodado do zero numa cópia limpa). README PT/EN/ES. Revisor independente em andamento.
 - 2026-12-04 · guia no ar com correções de 2 revisores (notas 5 e 6, reprovados só pelos vídeos ainda não publicados); caminho só-celular; commit d1efb09. Falta: OK do Nei → publicar 6 vídeos → links no guia → revisor final.
 - 2026-12-04 · piloto novo A1 (voz Ana ElevenLabs, manchete, trilha arco, J-cut, sidechain) → v3 msg 2227; 32,7 s, −14,1 LUFS, yuv420p. Amostras de voz ana/amanda/michele → v3 msgs 2224–2226. Aguarda escolha da voz + OK do piloto antes dos 11 restantes.
 - 2026-12-04 · Nei: 'a ana não gostei; estou entre a amanda e a michele, a michele parece mais autêntica, a amanda meiga meio demais'; 'não vi no vídeo a música, ela é importante'. Música subida (musica_vol 2.6, sidechain suave). A1 Michele → v3 msg 2229, A1 Amanda → msg 2230.
@@ -24,7 +24,7 @@
 - 04/12 04:58 · lote 16:9: A1–A3, B1–B3, C1–C3 prontos (folhas conferidas; Kling teve 'too many requests' e o retry resolveu). Faltam D1–D3 16:9 e os 12 em 9:16.
 - 2026-12-04 11:43 · YouTube a1-receita 16:9 lives1 → https://www.youtube.com/watch?v=fKPmwJakQx0
 - 2026-12-04 · v3: 24 vídeos enviados como vídeo (sendVideo) msgs 2314–2339
-- 2026-12-04 12:00 · Telegram: tópico com os 24 vídeos — INEMA.TDS https://t.me/c/2174331656/5762 · INEMA.NCIA https://t.me/c/2414677686/1220 (MENU + VIP 306)
+- 2026-12-04 12:00 · Telegram: tópico com os 24 vídeos — ARCKHÉ AI.TDS https://t.me/c/2174331656/5762 · ARCKHÉ AI.NCIA https://t.me/c/2414677686/1220 (MENU + VIP 306)
 - 2026-12-04 12:15 · Guia com os 12 + links lives1 (4a9d656, 5967010); portal aecfcf0 / inemabuscas 2814c67 / inemapro 7057c21; revisor 7,5 aprovado (miniaturas C1/C2/D1/D2 não batem com personagens — anotado)
 - 2026-12-04 13:00 · YouTube (lista completa em obra/logs/yt-links.txt, cópia abaixo): lives1/3/4/7 = 24 cada; lives12 = 8 (uploadLimitExceeded, continuar 05/12 com obra/yt-publica3.sh); lives11 = 0 (token OAuth recusado: Nei roda 'yt-pubx auth lives11')
   - a1-receita 169 lives1 https://www.youtube.com/watch?v=fKPmwJakQx0
@@ -131,7 +131,7 @@
   - a3-desembarque 916 lives12 https://www.youtube.com/watch?v=Joe_rD36H1c
   - b1-carta 169 lives12 https://www.youtube.com/watch?v=liGy--NstEo
   - b1-carta 916 lives12 https://www.youtube.com/watch?v=sMfKmJPqRP0
-- 2026-12-06 23:30 · guia: seção Estratégia (o que a IA não consegue + 6 prompts, kit/prompts/05) e Kit barato (--modo imagens, demo A1) em PT/EN/ES (b816330); portal 645de53 / inemabuscas be30f9c / pro da2bfb8; post no INEMA.NCIA tópico 1220 agendado 23:58 (obra/posta-ncia-kit.sh, log obra/logs/posta-ncia-kit.log); lives11/lives12: OAuth vencido (LIMITES)
+- 2026-12-06 23:30 · guia: seção Estratégia (o que a IA não consegue + 6 prompts, kit/prompts/05) e Kit barato (--modo imagens, demo A1) em PT/EN/ES (b816330); portal 645de53 / inemabuscas be30f9c / pro da2bfb8; post no ARCKHÉ AI.NCIA tópico 1220 agendado 23:58 (obra/posta-ncia-kit.sh, log obra/logs/posta-ncia-kit.log); lives11/lives12: OAuth vencido (LIMITES)
 - 2026-12-07 · Nei pediu refazer com Kling e publicar distribuindo em todos os lives. Custo medido: Agnes→Kling 16:9 = 1456 créditos (só D = 680); 9:16 todo no Kling = 2776; saldo 1028.8, teto 1500 já com 1296 gastos. Parado esperando escopo/teto (nada gasto).
 - 2026-12-07 01h · Nei: "quero 9x16 distribuir eles nos 24 canais (eventos extremos não)". Motor: --motor916 kling (obra/<id>/v916k, saida/<id>-916-kling.mp4). Saldo 988.8 cobre C1, C2, C3 e A1 (obra/lote-k916.sh); os outros 8 precisam de ~1830 créditos. Distribuição: obra/logs/k916-distribuicao.txt (12×4 canais, 3 por canal, 16 lives sem lives10), fila obra/yt-k916.sh + timer ia-n-amor-k916yt (10h/16h). Fila antiga ia-n-amor-yt.timer parada (stop) para não gastar o limite diário com as versões antigas.
 - 2026-12-07 03:50 · 9:16 Kling prontos: C1, C2, C3, A1 (saida/<id>-916-kling.mp4, 1080x1920, folhas ok). Kling saldo 116.8. Faltam 8 (sem crédito). Publicação ia-n-amor-k916yt rodando (16 envios: os 4 × 4 canais).

@@ -1,12 +1,12 @@
 # AI is not love — what AI can't do (and what it helps you do)
 
-[![AI is not love](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-n-amor/guia/en/)
+[![AI is not love](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 Six emotional commercials made with AI (Agnes + Kling) about the limits of AI, and the open kit so you can make your own.
 
-**Guide (PT · EN · ES):** https://inematds.github.io/ia-n-amor/guia/en/ · Open and free content from [INEMA.CLUB](https://inema.club).
+**Guide (PT · EN · ES):** https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/en/ · Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-n-amor).
 
 ## What it is
 
@@ -15,7 +15,7 @@ Three commercials show what AI will never know (the smell of grandma's kitchen, 
 Three show what it helped someone find the courage or the ability to do (the letter to the father, the bakery, the first note).
 The guide also explains why the "villain AI" became easy advertising and how to use that contrast in your project without lying.
 
-- **Roadmap (understand):** the [guide](https://inematds.github.io/ia-n-amor/guia/en/), with its 4 parts.
+- **Roadmap (understand):** the [guide](https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/en/), with its 4 parts.
 - **Playbook (build from scratch):** [PLAYBOOK.md](PLAYBOOK.md).
 - **Kit (use):** the `kit/` folder of this repository.
 
@@ -46,7 +46,7 @@ kit/
 
 Prerequisites: Python 3 + Pillow, ffmpeg (with libass), `AGNES_API_KEY` in a `.env`, the `kling` CLI
 (`npm i -g @klingai/cli-global` + `kling login`), a local TTS with your voice (we use
-[inemavox](https://github.com/inematds/inemavox) with Chatterbox). The soundtrack is generated in code (`trilha.py`); to use your own licensed music, save it as `obra/<id>/musica.wav`.
+[inemavox](https://github.com/linnoff88-dev/inemavox) with Chatterbox). The soundtrack is generated in code (`trilha.py`); to use your own licensed music, save it as `obra/<id>/musica.wav`.
 
 ## Technical installation
 
@@ -55,7 +55,7 @@ Prerequisites (tested versions), measured cost, the file tree, and each step wit
 - Python 3 with `numpy`, `scipy`, `Pillow`; `ffmpeg`; Montserrat ExtraBold and DejaVu Sans fonts.
 - Agnes: `AGNES_API_KEY=<SUA_CHAVE>` in a `.env` at the root (outside git).
 - Kling: official `kling` CLI logged in to your subscription (`kling login`).
-- Voice: [inemavox](https://github.com/inematds/inemavox) (Chatterbox + Whisper) with a wav of your voice in `VOZ_REF`, or your own recordings in `obra/<id>/voz/`.
+- Voice: [inemavox](https://github.com/linnoff88-dev/inemavox) (Chatterbox + Whisper) with a wav of your voice in `VOZ_REF`, or your own recordings in `obra/<id>/voz/`.
 - Test without AI: `cd kit/motor && python3 trilha.py /tmp/m.wav --seg 30` (generates 30 s of soundtrack).
 
 ## The process, from start to finish

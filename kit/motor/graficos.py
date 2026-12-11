@@ -114,9 +114,9 @@ def chat(dest, roteiro, cauda=0.8, manchete=None):
 
 
 def cartela(dest, linha1, linha2='', logo=None, seg=4.5):
-    """Frase final em branco sobre preto (linha2 em amarelo INEMA) e o logo embaixo, com fade."""
+    """Frase final em branco sobre preto (linha2 em amarelo ARCKHÉ AI) e o logo embaixo, com fade."""
     f1, f2 = fonte(F_TIT, 74), fonte(F_TIT, 74)
-    base = Image.new('RGB', (W, H), (1, 0, 8))  # mesmo preto do fundo do logo INEMA.CLUB
+    base = Image.new('RGB', (W, H), (1, 0, 8))  # mesmo preto do fundo do logo ARCKHÉ AI
     d = ImageDraw.Draw(base)
 
     def quebra(txt, f):

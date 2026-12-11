@@ -1,12 +1,12 @@
 # IA não é amor — o que a IA não pode fazer (e o que ela te ajuda a fazer)
 
-[![IA não é amor](guia/assets/banner.jpg)](https://inematds.github.io/ia-n-amor/guia/)
+[![IA não é amor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 Seis comerciais emocionais feitos com IA (Agnes + Kling) sobre o limite da IA, e o kit aberto para você fazer os seus.
 
-**Guia (PT · EN · ES):** https://inematds.github.io/ia-n-amor/guia/ · Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+**Guia (PT · EN · ES):** https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/ · Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-n-amor).
 
 ## O que é
 
@@ -15,7 +15,7 @@ Três comerciais mostram o que a IA nunca vai saber (o cheiro da cozinha da vó,
 Três mostram o que ela ajudou alguém a ter coragem ou capacidade de fazer (a carta para o pai, a confeitaria, o primeiro bilhete).
 O guia explica também por que a "IA vilã" virou publicidade fácil e como usar esse contraste no seu projeto sem mentir.
 
-- **Roadmap (entender):** o [guia](https://inematds.github.io/ia-n-amor/guia/), com as 4 partes.
+- **Roadmap (entender):** o [guia](https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/), com as 4 partes.
 - **Playbook (construir do zero):** [PLAYBOOK.md](PLAYBOOK.md).
 - **Kit (usar):** a pasta `kit/` deste repositório.
 
@@ -47,7 +47,7 @@ kit/
 
 Pré-requisitos: Python 3 + Pillow, ffmpeg (com libass), `AGNES_API_KEY` num `.env`, a CLI `kling`
 (`npm i -g @klingai/cli-global` + `kling login`), um TTS local com a sua voz (usamos o
-[inemavox](https://github.com/inematds/inemavox) com Chatterbox). A trilha é gerada em código (`trilha.py`); para usar uma música sua, com licença, salve-a em `obra/<id>/musica.wav`.
+[inemavox](https://github.com/linnoff88-dev/inemavox) com Chatterbox). A trilha é gerada em código (`trilha.py`); para usar uma música sua, com licença, salve-a em `obra/<id>/musica.wav`.
 
 ## Instalação técnica
 
@@ -56,7 +56,7 @@ Pré-requisitos (versões testadas), custo medido, a árvore de arquivos e cada 
 - Python 3 com `numpy`, `scipy`, `Pillow`; `ffmpeg`; fontes Montserrat ExtraBold e DejaVu Sans.
 - Agnes: `AGNES_API_KEY=<SUA_CHAVE>` num `.env` na raiz (fora do git).
 - Kling: CLI oficial `kling` logada na sua assinatura (`kling login`).
-- Voz: [inemavox](https://github.com/inematds/inemavox) (Chatterbox + Whisper) com um wav da sua voz em `VOZ_REF`, ou as suas gravações em `obra/<id>/voz/`.
+- Voz: [inemavox](https://github.com/linnoff88-dev/inemavox) (Chatterbox + Whisper) com um wav da sua voz em `VOZ_REF`, ou as suas gravações em `obra/<id>/voz/`.
 - Teste sem IA: `cd kit/motor && python3 trilha.py /tmp/m.wav --seg 30` (gera 30 s de trilha).
 
 ## O processo, do início ao fim

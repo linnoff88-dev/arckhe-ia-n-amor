@@ -1,6 +1,6 @@
 # PLAYBOOK — da pasta vazia ao seu comercial emocional feito com IA
 
-> Roadmap (entender): [o guia](https://inematds.github.io/ia-n-amor/guia/) · Playbook (construir): este arquivo · Kit (usar): a pasta `kit/`.
+> Roadmap (entender): [o guia](https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/) · Playbook (construir): este arquivo · Kit (usar): a pasta `kit/`.
 
 ## 1. O que você vai construir
 
@@ -35,7 +35,7 @@ Termos usados aqui:
 | Fonte Montserrat ExtraBold em `~/.local/share/fonts/Montserrat-ExtraBold.ttf` e DejaVu Sans | — | frase final e legenda |
 | Chave da Agnes | — | imagens e clipes de objeto |
 | CLI `kling` logada na sua conta | 0.2.1 | clipes com rosto |
-| Uma voz para narrar: o [inemavox](https://github.com/inematds/inemavox) (Chatterbox + Whisper) com um wav de 10–20 s da sua voz | — | narração conferida |
+| Uma voz para narrar: o [inemavox](https://github.com/linnoff88-dev/inemavox) (Chatterbox + Whisper) com um wav de 10–20 s da sua voz | — | narração conferida |
 | Claude Code ou Codex | — | escrever o roteiro com você |
 
 **Custo medido em 04/12/2026:** Kling `kling-video-v3_0_turbo` em 720p = **8 créditos por segundo** (clipe de 5 s = 40). Os 6 comerciais do repo gastaram **760 créditos** em 17 clipes. A Agnes não cobrou nada (11 âncoras, 30 cenas, 11 clipes). Voz e montagem rodam no seu computador.
@@ -65,7 +65,7 @@ ia-n-amor/
 🧠 você · ⚙️ terminal
 
 ```bash
-git clone https://github.com/inematds/ia-n-amor.git ~/projetos/ia-n-amor
+git clone https://github.com/linnoff88-dev/arckhe-ia-n-amor.git ~/projetos/ia-n-amor
 cd ~/projetos/ia-n-amor
 python3 -c "import numpy, scipy, PIL; print('python ok')"
 ffmpeg -version | head -1
