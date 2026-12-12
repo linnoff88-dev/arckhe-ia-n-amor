@@ -6,7 +6,7 @@
 
 Six emotional commercials made with AI (Agnes + Kling) about the limits of AI, and the open kit so you can make your own.
 
-**Guide (PT · EN · ES):** https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/en/ · Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-n-amor).
+**Guide (PT · EN · ES):** https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/en/ · Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-n-amor/arckhe-ia-n-amor).
 
 ## What it is
 

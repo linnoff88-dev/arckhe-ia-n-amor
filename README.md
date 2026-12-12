@@ -6,7 +6,7 @@
 
 Seis comerciais emocionais feitos com IA (Agnes + Kling) sobre o limite da IA, e o kit aberto para você fazer os seus.
 
-**Guia (PT · EN · ES):** https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/ · Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-n-amor).
+**Guia (PT · EN · ES):** https://linnoff88-dev.github.io/arckhe-ia-n-amor/guia/ · Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-n-amor/arckhe-ia-n-amor).
 
 ## O que é
 
